@@ -8,3 +8,9 @@ services:
     image: sargoth/example-backend:latest
     ports:
       - "8080:8080"
+    environment:
+      REDIS_HOST: redis
+
+  redis:
+    image: redis:latest
+    restart: unless-stopped
