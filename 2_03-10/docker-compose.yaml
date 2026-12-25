@@ -1,0 +1,10 @@
+services:
+  frontend:
+    image: sargoth/example-frontend:latest
+    ports:
+      - "5001:5001"
+
+  backend:
+    image: sargoth/example-backend:latest
+    ports:
+      - "8080:8080"
