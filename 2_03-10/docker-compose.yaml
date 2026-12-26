@@ -5,6 +5,7 @@ services:
   backend:
     image: sargoth/example-backend:latest
     environment:
+      REQUEST_ORIGIN: "http://localhost:8000"
       REDIS_HOST: redis
       POSTGRES_HOST: postgres
       POSTGRES_USER: postgres
